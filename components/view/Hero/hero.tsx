@@ -1,8 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import {
-  RiPhoneFill,
-  RiWhatsappFill,
   RiArrowRightLine,
   RiArrowRightUpLine,
   RiShieldCheckFill,
@@ -12,12 +10,16 @@ import {
   RiFlashlightFill,
   RiCheckDoubleFill,
   RiSteering2Fill,
+  RiToolsFill,
+  RiRadarFill,
 } from "@remixicon/react";
 
 import { heroBanner } from "@/config/imageConfig";
 import { SiteConfig } from "@/config/siteConfig";
 
-
+/* ----------------------------------------------------------------
+   DATA
+---------------------------------------------------------------- */
 const STATS = [
   { icon: RiTimeFill, value: "5–30", unit: "min", label: "Response" },
   { icon: RiBatteryChargeFill, value: "100", unit: "%", label: "Genuine parts" },
@@ -30,14 +32,18 @@ const TRUST = [
   "Transparent upfront pricing",
 ] as const;
 
+const CAPABILITIES = [
+  { icon: RiToolsFill, label: "Onsite diagnostics" },
+  { icon: RiBatteryChargeFill, label: "Battery replacement" },
+  { icon: RiShieldCheckFill, label: "Certified mechanics" },
+  { icon: RiRadarFill, label: "Rapid dispatch" },
+] as const;
+
+/* ----------------------------------------------------------------
+   HERO
+---------------------------------------------------------------- */
 export function Hero() {
-  const {
-    displayNumber,
-    numberCallLink,
-    whatsappCallLink,
-    city,
-    serviceAreas,
-  } = SiteConfig;
+  const { city, serviceAreas } = SiteConfig;
 
   return (
     <section
@@ -90,7 +96,7 @@ export function Hero() {
 
       <div className="relative mx-auto w-full max-w-[1400px] px-5 sm:px-8 lg:px-12">
         {/* ============================================================
-            TOP BAR — live status rail (mobile-first, inline)
+            TOP BAR — live status rail
         ============================================================ */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border/70 py-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/[0.06] px-3 py-1.5">
@@ -122,7 +128,7 @@ export function Hero() {
         {/* ============================================================
             MAIN — editorial 12-col grid
         ============================================================ */}
-        <div className="grid grid-cols-1 gap-12 py-12 md:py-16 lg:grid-cols-12 lg:gap-8 lg:py-20">
+        <div className="grid grid-cols-1 gap-12 py-8 lg:grid-cols-12 lg:gap-8 ">
           {/* ---------------------------------------------------------
               LEFT — oversized typographic stack
           --------------------------------------------------------- */}
@@ -131,12 +137,12 @@ export function Hero() {
             <div className="flex items-center gap-3">
               <span className="h-px w-8 bg-primary" />
               <span className="text-[11px] font-bold uppercase tracking-[0.28em] text-primary">
-                Dubai Car Mechanic &amp; Auto Battery
+                Mekfast Car Repair &amp; Auto Mechanic Dubai
               </span>
             </div>
 
             {/* Headline — oversized, editorial */}
-            <h1
+            {/* <h1
               id="hero-title"
               className="mt-6 font-serif text-[clamp(2.6rem,6.4vw,5.2rem)] font-bold leading-[0.98] -tracking-[0.03em] text-foreground"
             >
@@ -164,7 +170,37 @@ export function Hero() {
               delivered to
               <br />
               your <span className="text-primary">doorstep.</span>
-            </h1>
+            </h1> */}
+
+            <h1
+  id="hero-title"
+  className="mt-6 font-serif text-3xl md:text-4xl lg:text-5xl font-bold leading-[0.98] -tracking-[0.03em] text-foreground"
+>
+  Mobile Car Repair
+  <br />
+  in <span className="text-primary">Dubai</span> —{" "}
+  <span className="relative inline-block">
+    <span className="relative z-10 italic text-primary">24/7</span>
+    <svg
+      aria-hidden
+      viewBox="0 0 300 24"
+      className="absolute -bottom-1 left-0 z-0 h-3 w-full text-primary/25"
+      preserveAspectRatio="none"
+    >
+      <path
+        d="M2 16 C 60 4, 120 22, 180 12 S 260 4, 298 14"
+        stroke="currentColor"
+        strokeWidth="6"
+        fill="none"
+        strokeLinecap="round"
+      />
+    </svg>
+  </span>{" "}
+  Onsite
+  <br />
+  <span className="text-muted-foreground">Battery &amp; Mechanic</span>{" "}
+  <span className="text-primary">at Your Door.</span>
+</h1>
 
             <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-muted-foreground md:text-base">
               Fast, certified mobile car repair &amp; battery replacement across
@@ -188,68 +224,48 @@ export function Hero() {
               ))}
             </ul>
 
-            {/* Command bar — dual CTA + inline stats */}
-            <div className="mt-9 overflow-hidden rounded-2xl border border-border bg-card/70 backdrop-blur">
-              <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto]">
-                {/* Primary — call */}
-                <Link
-                  href={numberCallLink}
-                  className="group flex items-center gap-4 px-5 py-4 transition-colors hover:bg-primary/[0.06] sm:px-6"
-                >
-                  <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-lg shadow-primary/25 transition-transform group-hover:scale-105">
-                    <RiPhoneFill className="size-4" />
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground">
-                      Call now · 24/7
-                    </span>
-                    <span className="block truncate text-base font-bold text-foreground sm:text-lg">
-                      {displayNumber}
-                    </span>
-                  </span>
-                  <RiArrowRightLine className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary" />
-                </Link>
+            {/* Capability chips */}
+            <ul className="mt-8 flex flex-wrap gap-2">
+              {CAPABILITIES.map((c) => {
+                const Icon = c.icon;
+                return (
+                  <li
+                    key={c.label}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card/60 px-3 py-1.5 text-[11.5px] font-semibold text-foreground/80 backdrop-blur transition-colors hover:border-primary/40 hover:text-foreground"
+                  >
+                    <Icon className="size-3.5 text-primary" />
+                    {c.label}
+                  </li>
+                );
+              })}
+            </ul>
 
-                {/* Secondary — WhatsApp */}
-                <Link
-                  href={whatsappCallLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex items-center gap-3 border-t border-border bg-background/40 px-5 py-4 transition-colors hover:bg-primary/[0.06] sm:border-l sm:border-t-0 sm:px-6"
-                >
-                  <RiWhatsappFill className="size-5 text-primary" />
-                  <span className="text-sm font-semibold text-foreground">
-                    WhatsApp us
-                  </span>
-                  <RiArrowRightUpLine className="size-3.5 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary" />
-                </Link>
-              </div>
-
-              {/* Stats footer */}
-              <div className="grid grid-cols-3 divide-x divide-border border-t border-border">
-                {STATS.map((s) => {
-                  const Icon = s.icon;
-                  return (
-                    <div
-                      key={s.label}
-                      className="flex items-center gap-2.5 px-4 py-3 sm:px-5"
-                    >
-                      <Icon className="size-4 shrink-0 text-primary" />
-                      <div className="min-w-0">
-                        <p className="text-sm font-bold leading-none text-foreground">
-                          {s.value}
-                          <span className="ml-0.5 text-[10px] font-semibold text-muted-foreground">
-                            {s.unit}
-                          </span>
-                        </p>
-                        <p className="mt-1 truncate text-[9.5px] font-bold uppercase tracking-wider text-muted-foreground">
-                          {s.label}
-                        </p>
-                      </div>
+            {/* Stats rail — crisp, full-width */}
+            <div className="mt-8 grid grid-cols-3 divide-x divide-border overflow-hidden rounded-2xl border border-border bg-card/60 backdrop-blur">
+              {STATS.map((s) => {
+                const Icon = s.icon;
+                return (
+                  <div
+                    key={s.label}
+                    className="flex items-center gap-2.5 px-4 py-3.5 sm:px-5"
+                  >
+                    <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+                      <Icon className="size-4 text-primary" />
+                    </span>
+                    <div className="min-w-0">
+                      <p className="text-base font-bold leading-none text-foreground">
+                        {s.value}
+                        <span className="ml-0.5 text-[10px] font-semibold text-muted-foreground">
+                          {s.unit}
+                        </span>
+                      </p>
+                      <p className="mt-1 truncate text-[9.5px] font-bold uppercase tracking-wider text-muted-foreground">
+                        {s.label}
+                      </p>
                     </div>
-                  );
-                })}
-              </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
 
@@ -346,9 +362,6 @@ export function Hero() {
             </div>
           </div>
         </div>
-
-
-       
       </div>
     </section>
   );

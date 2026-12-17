@@ -1,5 +1,17 @@
 
 
+
+
+
+
+
+
+
+as a world top class frontned web developer  , design and ui ux expert you have to make this hero section more beautiful , efficative , modern , eye catching , totally different and world class ultra modern design and remove phone number and whatsapp button from hero component,,,,pixel perfect design ,,,perfect frontsize and font and make it perfect and modern 
+
+
+
+
 -------------------------------------------
 
 /*

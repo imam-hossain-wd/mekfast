@@ -154,65 +154,7 @@ export function Navbar() {
 
   return (
     <>
-      {/* ==============================================================
-          COMMAND RAIL (desktop-only) — live status strip
-      ============================================================== */}
-      <div className="hidden bg-foreground text-background lg:block">
-        <div className="mx-auto flex h-9 max-w-[1400px] items-center justify-between px-12 text-[10.5px] font-semibold uppercase tracking-[0.16em]">
-          {/* Left — live beacon + address + hours */}
-          <div className="flex items-center gap-5">
-            <span className="inline-flex items-center gap-1.5">
-              <span className="relative flex size-1.5">
-                <span className="absolute inline-flex size-full animate-ping rounded-full bg-primary/70" />
-                <span className="relative inline-flex size-1.5 rounded-full bg-primary" />
-              </span>
-              <span className="text-primary">Dispatch online</span>
-            </span>
-
-            <span className="h-3 w-px bg-background/20" />
-
-            <span className="inline-flex items-center gap-1.5 text-background/60">
-              <RiMapPinLine className="size-3 text-primary" />
-              {SiteConfig.location} · {SiteConfig.city}
-            </span>
-
-            <span className="h-3 w-px bg-background/20" />
-
-            <span className="inline-flex items-center gap-1.5 text-background/60">
-              <RiTimeFill className="size-3 text-primary" />
-              24/7 ·{" "}
-              <span className="font-mono tabular-nums text-background/80">
-                {clock}
-              </span>{" "}
-              GST
-            </span>
-          </div>
-
-          {/* Right — email + rating */}
-          <div className="flex items-center gap-5">
-            <a
-              href={`mailto:${SiteConfig.email}`}
-              className="inline-flex items-center gap-1.5 text-background/60 transition-colors hover:text-primary"
-            >
-              <RiMailFill className="size-3 text-primary" />
-              {SiteConfig.email}
-            </a>
-
-            <span className="h-3 w-px bg-background/20" />
-
-            <span className="inline-flex items-center gap-1.5 text-background/60">
-              <span className="flex items-center gap-0.5">
-                {[...Array(5)].map((_, i) => (
-                  <RiStarFill key={i} className="size-2.5 text-primary" />
-                ))}
-              </span>
-              <span className="text-background/80">5.0</span>
-              <span className="text-background/50">· 500+ reviews</span>
-            </span>
-          </div>
-        </div>
-      </div>
-
+    
       {/* ==============================================================
           COMMAND BAR — sticky header
       ============================================================== */}
