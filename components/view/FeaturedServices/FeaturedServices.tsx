@@ -19,6 +19,7 @@ import {
 import { services } from "@/data/services/services";
 import { SiteConfig } from "@/config/siteConfig";
 import { ServiceCard } from "@/components/shared/Card/ServiceCard";
+import { Button } from "@/components/ui/button";
 
 const FEATURED_SERVICE_SLUGS = [
   "battery-replacement",
@@ -147,37 +148,6 @@ export function FeaturedServices({
               {subtitle}
             </p>
           </div>
-
-          {/* Stat rail */}
-          <div className="grid grid-cols-3 divide-x divide-border overflow-hidden rounded-2xl border border-border bg-card/70 backdrop-blur lg:col-span-5">
-            <div className="px-4 py-4 sm:px-5">
-              <p className="text-[9.5px] font-bold uppercase tracking-[0.2em] text-muted-foreground">
-                Response
-              </p>
-              <p className="mt-1 text-base font-bold leading-none text-foreground sm:text-lg">
-                {responseTime.split(" ")[0]}
-                <span className="ml-0.5 text-[11px] font-semibold text-muted-foreground">
-                  min
-                </span>
-              </p>
-            </div>
-            <div className="px-4 py-4 sm:px-5">
-              <p className="text-[9.5px] font-bold uppercase tracking-[0.2em] text-muted-foreground">
-                Services
-              </p>
-              <p className="mt-1 text-base font-bold leading-none text-foreground sm:text-lg">
-                {String(displayServices.length).padStart(2, "0")}
-              </p>
-            </div>
-            <div className="px-4 py-4 sm:px-5">
-              <p className="text-[9.5px] font-bold uppercase tracking-[0.2em] text-muted-foreground">
-                Coverage
-              </p>
-              <p className="mt-1 text-base font-bold leading-none text-foreground sm:text-lg">
-                {serviceAreas.length}+
-              </p>
-            </div>
-          </div>
         </div>
 
         {/* ============================================================
@@ -197,79 +167,18 @@ export function FeaturedServices({
           ))}
         </div>
 
-        {/* ============================================================
-            MANIFEST FOOTER — sign-off strip (replaces banner)
-        ============================================================ */}
-        {!showAll && (
-          <div className="mt-12 overflow-hidden rounded-2xl border border-border bg-card">
-            <div className="flex flex-col gap-6 p-6 sm:p-7 lg:flex-row lg:items-center lg:justify-between">
-              {/* Left — narrative */}
-              <div className="max-w-xl">
-                <div className="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-primary">
-                  <RiSparklingFill className="size-3" />
-                  Full manifest · {services.length} services
-                </div>
-                <h3 className="mt-2 font-serif text-xl font-bold leading-snug -tracking-tight text-foreground sm:text-2xl">
-                  Need something{" "}
-                  <span className="italic text-primary">not listed</span>?
-                </h3>
-                <p className="mt-2 text-[13.5px] leading-relaxed text-muted-foreground">
-                  We handle{" "}
-                  <span className="font-semibold text-foreground">
-                    {services.length}+ mobile services
-                  </span>{" "}
-                  across {SiteConfig.city} — AC, alternator, brakes, batteries,
-                  and everything between. If it&apos;s on your car, we can fix
-                  it onsite.
-                </p>
-              </div>
 
-              {/* Right — dual CTA */}
-              <div className="flex flex-col gap-2.5 sm:flex-row">
-                <Link
-                  href={numberCallLink}
-                  className="group inline-flex h-12 items-center justify-center gap-2.5 rounded-xl bg-primary px-6 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/25 transition-all duration-200 hover:bg-primary/90 hover:shadow-primary/40"
-                >
-                  <RiPhoneFill className="size-4" />
-                  {displayNumber}
-                  <RiArrowRightLine className="size-4 transition-transform group-hover:translate-x-0.5" />
-                </Link>
-                <Link
-                  href="/services"
-                  className="group inline-flex h-12 items-center justify-center gap-2.5 rounded-xl border border-border bg-background px-6 text-sm font-bold text-foreground transition-colors hover:border-primary hover:text-primary"
-                >
-                  Full service catalog
-                  <RiArrowRightUpLine className="size-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                </Link>
-              </div>
-            </div>
+<div>
+  <Link href="/services" className="mt-8 flex items-center justify-center "> 
+  
+  <Button className="px-10 py-5 rounded text-md">
 
-            {/* Trust rail */}
-            <div className="grid grid-cols-2 divide-x divide-border border-t border-border sm:grid-cols-4">
-              {[
-                { icon: RiTimeFill, label: `${responseTime} response` },
-                { icon: RiShieldCheckFill, label: "Workmanship warranty" },
-                { icon: RiFlashlightFill, label: "24/7 dispatch" },
-                { icon: RiCompass3Line, label: `All ${serviceAreas.length} areas` },
-              ].map((t) => {
-                const Icon = t.icon;
-                return (
-                  <div
-                    key={t.label}
-                    className="flex items-center gap-2.5 px-4 py-3.5"
-                  >
-                    <span className="flex size-7 shrink-0 items-center justify-center rounded-md bg-primary/10">
-                      <Icon className="size-3.5 text-primary" />
-                    </span>
-                    <span className="truncate text-[10.5px] font-bold uppercase tracking-[0.14em] text-muted-foreground">
-                      {t.label}
-                    </span>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        )}
+    All Services
+  </Button>
+  </Link>
+
+</div>
+
       </div>
     </section>
   );

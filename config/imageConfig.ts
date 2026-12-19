@@ -46,7 +46,63 @@ import project17 from '../assets/projects/17.jpeg';
 import project18 from '../assets/projects/18.jpeg'; 
 import project19 from '../assets/projects/19.jpeg'; 
 
+// battery brands
 
+import acDelco from '../assets/battery/ACDelco-battery-e1756358433918.webp';
+import amaron from '../assets/battery/Amaron-Battery.webp';
+import bosch from '../assets/battery/Bosch-Battery.webp';
+import deta from '../assets/battery/Deta-battery.webp';
+import duracell from '../assets/battery/duracell-car-battery-e1756359518722.webp';
+import energizer from '../assets/battery/Energizer-battery.webp';
+import eveready from '../assets/battery/Eveready-battery.webp';
+import exide from '../assets/battery/Exide-Battery.webp';
+import fiamm from '../assets/battery/Fiamm-battery.webp';
+import forgo from '../assets/battery/Forgo-batteryy.webp';
+import globatt from '../assets/battery/Globatt-e1756300752832.webp';
+import infinity from '../assets/battery/Infinity-batter.webp';
+import jpc from '../assets/battery/JPC-battery.webp';
+import kays from '../assets/battery/Kays-Battery.webp';
+import metro from '../assets/battery/Metro-batteryy.webp';
+import optimaBlue from '../assets/battery/Optima-Blue-Top-Battery.webp';
+import optimaRed from '../assets/battery/optima-red-top-battery.webp';
+import optimaYellow from '../assets/battery/Optima-Yellow-Top-battery.webp';
+import panasonic from '../assets/battery/panasonic-battery.webp';
+import sbk from '../assets/battery/SBK-Car-Battery.webp';
+import seban from '../assets/battery/seban-battery.webp';
+import solite from '../assets/battery/Solite-e1756358466726.webp';
+import tuflong from '../assets/battery/tuflong-battery.webp';
+import varta from '../assets/battery/Varta-battery.webp';
+import zeetex from '../assets/battery/Zeetex-battery-e1756359715796.png';
+
+
+
+export const batteryBrands = {
+    acDelco,
+    amaron,
+    bosch,
+    deta,
+    duracell,
+    energizer,
+    eveready,
+    exide,
+    fiamm,
+    forgo,
+    globatt,
+    infinity,
+    jpc,
+    kays,
+    metro,
+    optimaBlue,
+    optimaRed,
+    optimaYellow,
+    panasonic,
+    sbk,
+    seban,
+    solite,
+    tuflong,
+    varta,
+    zeetex
+}
 
 
 
