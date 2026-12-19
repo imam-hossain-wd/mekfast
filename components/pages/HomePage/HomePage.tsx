@@ -9,6 +9,7 @@ import BatteryCarousel from '@/components/view/BatteryCarousel/BatteryCarousel'
 import WhyChooseUs from '@/components/view/WhyChooseUs/WhyChooseUs'
 import React from 'react'
 import HowItWorks from '@/components/view/HowItWorks/HowItWorks';
+import OnsiteMobileMechanic from '@/components/view/OnsiteMobileMechanic/OnsiteMobileMechanic';
 
 export default function HomePage() {
   return (
@@ -17,6 +18,7 @@ export default function HomePage() {
         {/* <BatteryCarousel /> */}
         <HowItWorks />
         <FeaturedServices />
+        <OnsiteMobileMechanic />
         <ServiceAreas />
         <WhoWeAre />
         <WhyChooseUs />
