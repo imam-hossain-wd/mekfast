@@ -14,7 +14,7 @@ import {
   RiRadarFill,
 } from "@remixicon/react";
 
-import { heroBanner } from "@/config/imageConfig";
+import { banners, heroBanner } from "@/config/imageConfig";
 import { SiteConfig } from "@/config/siteConfig";
 
 /* ----------------------------------------------------------------
@@ -141,16 +141,15 @@ export function Hero() {
               </span>
             </div>
 
-            {/* Headline — oversized, editorial */}
-            {/* <h1
+            <h1
               id="hero-title"
-              className="mt-6 font-serif text-[clamp(2.6rem,6.4vw,5.2rem)] font-bold leading-[0.98] -tracking-[0.03em] text-foreground"
+              className="mt-6 font-serif text-3xl md:text-4xl lg:text-5xl font-bold leading-[0.98] -tracking-[0.03em] text-foreground"
             >
-              Roadside{" "}
+              Mobile Car Repair
+              <br />
+              in <span className="text-primary">Dubai</span> —{" "}
               <span className="relative inline-block">
-                <span className="relative z-10 italic text-primary">
-                  rescue
-                </span>
+                <span className="relative z-10 italic text-primary">24/7</span>
                 <svg
                   aria-hidden
                   viewBox="0 0 300 24"
@@ -165,42 +164,12 @@ export function Hero() {
                     strokeLinecap="round"
                   />
                 </svg>
-              </span>
+              </span>{" "}
+              Onsite
               <br />
-              delivered to
-              <br />
-              your <span className="text-primary">doorstep.</span>
-            </h1> */}
-
-            <h1
-  id="hero-title"
-  className="mt-6 font-serif text-3xl md:text-4xl lg:text-5xl font-bold leading-[0.98] -tracking-[0.03em] text-foreground"
->
-  Mobile Car Repair
-  <br />
-  in <span className="text-primary">Dubai</span> —{" "}
-  <span className="relative inline-block">
-    <span className="relative z-10 italic text-primary">24/7</span>
-    <svg
-      aria-hidden
-      viewBox="0 0 300 24"
-      className="absolute -bottom-1 left-0 z-0 h-3 w-full text-primary/25"
-      preserveAspectRatio="none"
-    >
-      <path
-        d="M2 16 C 60 4, 120 22, 180 12 S 260 4, 298 14"
-        stroke="currentColor"
-        strokeWidth="6"
-        fill="none"
-        strokeLinecap="round"
-      />
-    </svg>
-  </span>{" "}
-  Onsite
-  <br />
-  <span className="text-muted-foreground">Battery &amp; Mechanic</span>{" "}
-  <span className="text-primary">at Your Door.</span>
-</h1>
+              <span className="text-muted-foreground">Battery &amp; Mechanic</span>{" "}
+              <span className="text-primary">at Your Door.</span>
+            </h1>
 
             <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-muted-foreground md:text-base">
               Fast, certified mobile car repair &amp; battery replacement across
@@ -279,85 +248,25 @@ export function Hero() {
 
               {/* Ticket card */}
               <div className="relative overflow-hidden rounded-[26px] border border-border bg-muted shadow-2xl shadow-foreground/[0.08]">
-                <div className="relative aspect-[4/3] w-full">
+                <div className="relative aspect-[5/4] w-full">
                   <Image
-                    src={heroBanner?.hero}
+                    src={banners?.hero}
                     alt="Certified mobile car mechanic repairing a vehicle on-site in Dubai"
                     fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 40vw"
-                    className="object-cover"
+                    // className="object-cover"
                   />
 
                   {/* Gradient wash */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
-
-                  {/* Corner crop marks */}
-                  <div className="pointer-events-none absolute left-4 top-4 size-8">
-                    <span className="absolute left-0 top-0 h-px w-6 bg-primary/80" />
-                    <span className="absolute left-0 top-0 h-6 w-px bg-primary/80" />
-                  </div>
-
-                  {/* Top-right chip */}
-                  <div className="absolute right-4 top-4 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/40 px-2.5 py-1 backdrop-blur-md">
-                    <span className="relative flex size-1.5">
-                      <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-400/70" />
-                      <span className="relative inline-flex size-1.5 rounded-full bg-emerald-400" />
-                    </span>
-                    <span className="text-[9.5px] font-bold uppercase tracking-[0.16em] text-white">
-                      Onsite now
-                    </span>
-                  </div>
-
-                  {/* Bottom caption */}
-                  <div className="absolute inset-x-0 bottom-0 p-5">
-                    <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-primary">
-                      Certified onsite service
-                    </p>
-                    <p className="mt-1.5 text-sm font-semibold text-white/95">
-                      Battery · Diagnostics · Repairs
-                    </p>
-                  </div>
+                 
                 </div>
 
                 {/* Punch-line divider (ticket motif) */}
                 <div className="relative h-px bg-border">
                   <span className="absolute -left-3 top-1/2 size-5 -translate-y-1/2 rounded-full bg-background" />
                   <span className="absolute -right-3 top-1/2 size-5 -translate-y-1/2 rounded-full bg-background" />
-                </div>
-
-                {/* Ticket stub */}
-                <div className="flex items-center justify-between gap-3 bg-card px-5 py-4">
-                  <div>
-                    <p className="text-[9.5px] font-bold uppercase tracking-[0.2em] text-muted-foreground">
-                      Avg. response
-                    </p>
-                    <p className="mt-0.5 text-base font-bold text-foreground">
-                      5–30{" "}
-                      <span className="text-xs font-semibold text-muted-foreground">
-                        min
-                      </span>
-                    </p>
-                  </div>
-                  <div className="h-8 w-px bg-border" />
-                  <div>
-                    <p className="text-[9.5px] font-bold uppercase tracking-[0.2em] text-muted-foreground">
-                      Availability
-                    </p>
-                    <p className="mt-0.5 text-base font-bold text-foreground">
-                      24/7
-                    </p>
-                  </div>
-                  <div className="h-8 w-px bg-border" />
-                  <div>
-                    <p className="text-[9.5px] font-bold uppercase tracking-[0.2em] text-muted-foreground">
-                      Coverage
-                    </p>
-                    <p className="mt-0.5 text-base font-bold text-foreground">
-                      {serviceAreas.length}+
-                    </p>
-                  </div>
-                </div>
+                </div> 
               </div>
             </div>
           </div>

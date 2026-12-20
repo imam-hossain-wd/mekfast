@@ -2,7 +2,7 @@
 import logo from "../assets/logo/logo.png"
 
 // Hero Banner
-import hero from "../assets/hero/hero.jpg";
+
 
 //service banners
 import acRepair from "../assets/service-banner/ac-repair.png";
@@ -47,7 +47,6 @@ import project18 from '../assets/projects/18.jpeg';
 import project19 from '../assets/projects/19.jpeg'; 
 
 // battery brands
-
 import acDelco from '../assets/battery/ACDelco-battery-e1756358433918.webp';
 import amaron from '../assets/battery/Amaron-Battery.webp';
 import bosch from '../assets/battery/Bosch-Battery.webp';
@@ -74,6 +73,111 @@ import tuflong from '../assets/battery/tuflong-battery.webp';
 import varta from '../assets/battery/Varta-battery.webp';
 import zeetex from '../assets/battery/Zeetex-battery-e1756359715796.png';
 
+
+// brand logoes
+import cadillac from '../assets/brand/American/cadillac-icon.jpg';
+import chevrolet from '../assets/brand/American/chevrolet-icon.jpg';
+import dodge from '../assets/brand/American/dodge-icon.jpg';
+import ford from '../assets/brand/American/ford-icon.jpg';
+import gmc from '../assets/brand/American/gmc-icon.jpg';
+import hummer from '../assets/brand/American/hummer-icon.jpg';
+import jeep from '../assets/brand/American/jeep-icon.jpg';
+import lincoln from '../assets/brand/American/lincoln-icon.jpg';
+import tesla from '../assets/brand/American/tesla-icon.jpg';
+
+import bentley from '../assets/brand/British/bentley-icon.jpg';
+import jaguar from '../assets/brand/British/jaguar-icon.jpg';
+import landrover from '../assets/brand/British/land-rover-icon.jpg';
+import mclaren from '../assets/brand/British/mclaren-icon.jpg';
+import mg from '../assets/brand/British/mg-icon.jpg';
+import mini from '../assets/brand/British/mini-icon.jpg';
+import rollsroyce from '../assets/brand/British/rolls-royce-icon.jpg';
+
+import renault from '../assets/brand/French/renault-icon.jpg';
+import peugeot from '../assets/brand/French/peugeot-icon.jpg';
+import citroen from '../assets/brand/French/citroen-icon.jpg';
+import bugatti from '../assets/brand/French/bugatti-icon.jpg';
+
+import audi from '../assets/brand/German/audi-icon.jpg';
+import bmw from '../assets/brand/German/bmw-icon.jpg';
+import mercedes from '../assets/brand/German/mercedes-benz-icon.jpg';
+import porsche from '../assets/brand/German/porsche-icon.jpg';
+import volkswagen from '../assets/brand/German/volkswagen-icon.jpg';
+
+import ferrari from '../assets/brand/others/ferrari-icon.jpg';
+import fiat from '../assets/brand/others/fiat-icon.jpg';
+import geely from '../assets/brand/others/geely-icon.jpg';
+import hyundai from '../assets/brand/others/hyundai-icon.jpg';
+import kia from '../assets/brand/others/kia-icon.jpg';
+import lamborghini from '../assets/brand/others/lamborghini-icon.jpg';
+import maserati from '../assets/brand/others/maserati-icon.jpg';
+import skoda from '../assets/brand/others/skoda-icon.jpg';
+import nissan from '../assets/brand/Japanese/nissan-icon.jpg';
+import toyota from '../assets/brand/Japanese/toyota-icon.jpg';
+
+import aboutUs from '../assets/banners/about-us.png';
+import hero from "../assets/banners/hero.png";
+
+
+export const banners = {
+  aboutUs,
+  hero,
+}
+
+export const brandsImages = {
+    americanbrands: {
+        cadillac,
+        chevrolet,
+        dodge,
+        ford,
+        gmc,
+        hummer,
+        jeep,
+        lincoln,
+        tesla
+    },
+
+    britishbrands: {
+        bentley,
+        jaguar,
+        landrover,
+        mclaren,
+        mg,
+        mini,
+        rollsroyce
+    },
+    japanesebrands: {
+        audi,
+        bmw,
+        mercedes,
+        porsche,
+        volkswagen,
+        nissan,
+        toyota
+
+    },
+
+    frenchbrands: {
+        renault,
+        peugeot,
+        citroen,
+        bugatti
+    },
+
+    otherbrands: {
+        ferrari,
+        fiat,
+        geely,
+        hyundai,
+        kia,
+        lamborghini,
+        maserati,
+        mg,
+        porsche,
+        skoda
+    }
+
+}
 
 
 export const batteryBrands = {
@@ -159,6 +263,3 @@ export const ServiceBanner = {
 };
 
 
-export const heroBanner = {
-    hero
-}

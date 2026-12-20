@@ -1,34 +1,75 @@
+
 export const aboutUs = {
-    para1: "Founded in 2014, Go Battery Car Repair Mobile Mechanic Dubai was built to eliminate the frustration, towing expenses, and wasted hours associated with traditional brick-and-mortar auto garages. As a premier 24/7 mobile car repair and roadside rescue service, we operate as a fully equipped garage on wheels. We dispatch certified, expert mechanics directly to your exact GPS location—whether you are stranded on a major highway shoulder, parked in your apartment basement, or at your workplace.",
-    para2: "From urgent on-site battery replacements and jump-starts to advanced computer diagnostics, electrical troubleshooting, and emergency mechanical fixes, our technicians deliver complete auto care wherever your car is parked. Headquartered near Jebel Ali and the bustling southern Dubai corridors, our mobile rescue units blanket key service areas including Jebel Ali Industrial Area, Discovery Gardens, Dubai Marina, Jumeirah Lakes Towers (JLT), Al Furjan, and Dubai South. Backed by a rapid 5 to 30 minutes emergency response time, upfront transparent pricing, and 100% genuine parts, we bring dependable dealership-level expertise straight to your door."
+    para1: "Mekfast Car Repair Auto Mechanic is a 24/7 mobile car repair and auto mechanic service in Dubai, helping drivers since 2020. We started with a simple belief: a breakdown should not mean a tow truck, a lost day, or a surprise invoice. So we bring a fully equipped workshop to wherever your car is, whether that is your home, office, parking lot, or the roadside, and we fix it on the spot, without towing.",
+    para2: "Our certified, experienced mechanics handle battery replacement and jump-starts, computer diagnostics, mechanical and electrical repairs, and routine maintenance for all makes and models, using genuine parts. If you prefer a workshop visit, our garage at G17 Street, East Centre, Jumeirah Park, Al Thanyah Fifth is open around the clock too. Our mobile team covers Jumeirah Golf Estates, Dubai Sports City, Jumeirah Village Circle, Emirates Hills, Arabian Ranches, DAMAC Hills, Dubai Motor City, Arjan, Town Square Dubai, Mudon, Remraam, and nearby communities. With a typical arrival time of 5 to 30 minutes, clear upfront pricing, and no appointment needed, we make car trouble in Dubai fast, honest, and stress-free."
 };
 
 export const whyChooseUs = [
     {
         name: "Rapid 5–30 Minute Onsite Arrival",
-        description: "Our mobile mechanics are strategically stationed across key Dubai highway arteries and commercial hubs, allowing us to deliver the fastest emergency dispatch and roadside response times when you need help most."
+        description: "Our mobile mechanics are dispatched the moment you call, so help typically reaches you within 5 to 30 minutes. Whether you are stuck in a basement car park or on a busy Dubai road, you are not left waiting."
     },
     {
-        name: "Complete Onsite Diagnostic & Repair Capabilities",
-        description: "Equipped with state-of-the-art diagnostic scanners and specialized tools, our certified technicians resolve up to 90% of vehicle breakdowns right on the spot—completely eliminating the cost and hassle of flatbed towing."
+        name: "24/7/365 Emergency Coverage",
+        description: "Cars do not break down on a schedule, and neither do we. Our rescue team works day and night, every day of the year, including weekends and public holidays, across Dubai."
     },
     {
-        name: "100% Genuine Batteries & OEM Parts",
-        description: "We supply and install only authentic, factory-approved batteries (such as Varta, Amaron, and ACDelco) and genuine replacement components, ensuring long-term durability and peak performance for all vehicle makes and models."
+        name: "Onsite Repairs, No Towing Needed",
+        description: "We carry diagnostic equipment and professional tools to your location, and most repairs are completed right where your car is parked. You skip the cost and hassle of a tow truck and a garage queue."
     },
     {
-        name: "100% Transparent, Upfront Pricing",
-        description: "No hidden fees, no surprise call-out charges, and no inflated workshop invoices. We provide clear, itemized pricing before starting any repair work so you always know exactly what you are paying for."
+        name: "Mobile Service or Our Garage, Your Choice",
+        description: "Get repaired at home, at the office, in a parking lot, or by the roadside. If you would rather visit us, our Jumeirah Park garage is open 24 hours, so you decide what suits your day."
     },
     {
-        name: "24/7/365 Round-the-Clock Emergency Coverage",
-        description: "Car troubles don't keep regular business hours. Our dedicated rescue teams operate 24 hours a day, 7 days a week across all weekends and public holidays throughout Dubai and surrounding areas."
+        name: "Certified, Experienced Technicians",
+        description: "Every job is handled by qualified mechanics with years of hands-on experience across all makes and models. They diagnose the real problem first and fix it right, so you are not paying for guesswork."
     },
     {
-        name: "Certified Technicians & Guaranteed Workmanship",
-        description: "Every service is performed by seasoned, multi-brand auto mechanics with years of hands-on expertise. We back our craftsmanship with solid service guarantees to give you complete peace of mind on the road."
+        name: "100% Genuine Batteries and Parts",
+        description: "We supply and fit only genuine batteries and parts, so your repair lasts and your car performs as it should. Quality parts also protect your vehicle from repeat breakdowns."
+    },
+    {
+        name: "Transparent, Fair Pricing",
+        description: "You get a clear price before any work starts, with no hidden charges and no inflated invoices. Our best price guarantee means you always know what you are paying for."
+    },
+    {
+        name: "360° Safety Check and Service Warranty",
+        description: "We look at the wider health of your car while we are there and tell you honestly what needs attention. Our work is backed by a service warranty, and our customer-first approach is why drivers call us again."
     }
 ];
+
+// export const aboutUs = {
+//     para1: "Founded in 2014, Go Battery Car Repair Mobile Mechanic Dubai was built to eliminate the frustration, towing expenses, and wasted hours associated with traditional brick-and-mortar auto garages. As a premier 24/7 mobile car repair and roadside rescue service, we operate as a fully equipped garage on wheels. We dispatch certified, expert mechanics directly to your exact GPS location—whether you are stranded on a major highway shoulder, parked in your apartment basement, or at your workplace.",
+//     para2: "From urgent on-site battery replacements and jump-starts to advanced computer diagnostics, electrical troubleshooting, and emergency mechanical fixes, our technicians deliver complete auto care wherever your car is parked. Headquartered near Jebel Ali and the bustling southern Dubai corridors, our mobile rescue units blanket key service areas including Jebel Ali Industrial Area, Discovery Gardens, Dubai Marina, Jumeirah Lakes Towers (JLT), Al Furjan, and Dubai South. Backed by a rapid 5 to 30 minutes emergency response time, upfront transparent pricing, and 100% genuine parts, we bring dependable dealership-level expertise straight to your door."
+// };
+
+// export const whyChooseUs = [
+//     {
+//         name: "Rapid 5–30 Minute Onsite Arrival",
+//         description: "Our mobile mechanics are strategically stationed across key Dubai highway arteries and commercial hubs, allowing us to deliver the fastest emergency dispatch and roadside response times when you need help most."
+//     },
+//     {
+//         name: "Complete Onsite Diagnostic & Repair Capabilities",
+//         description: "Equipped with state-of-the-art diagnostic scanners and specialized tools, our certified technicians resolve up to 90% of vehicle breakdowns right on the spot—completely eliminating the cost and hassle of flatbed towing."
+//     },
+//     {
+//         name: "100% Genuine Batteries & OEM Parts",
+//         description: "We supply and install only authentic, factory-approved batteries (such as Varta, Amaron, and ACDelco) and genuine replacement components, ensuring long-term durability and peak performance for all vehicle makes and models."
+//     },
+//     {
+//         name: "100% Transparent, Upfront Pricing",
+//         description: "No hidden fees, no surprise call-out charges, and no inflated workshop invoices. We provide clear, itemized pricing before starting any repair work so you always know exactly what you are paying for."
+//     },
+//     {
+//         name: "24/7/365 Round-the-Clock Emergency Coverage",
+//         description: "Car troubles don't keep regular business hours. Our dedicated rescue teams operate 24 hours a day, 7 days a week across all weekends and public holidays throughout Dubai and surrounding areas."
+//     },
+//     {
+//         name: "Certified Technicians & Guaranteed Workmanship",
+//         description: "Every service is performed by seasoned, multi-brand auto mechanics with years of hands-on expertise. We back our craftsmanship with solid service guarantees to give you complete peace of mind on the road."
+//     }
+// ];
 
 /*
 24/7 availablility 

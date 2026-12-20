@@ -35,8 +35,7 @@ export default function RootLayout({
         <main>
           <Navbar />
           <SchemaScript />
-          <GoogleTagManager gtmId="GTM-T7FNQWTK" />
-          <FloatingButtons />
+          {/* <FloatingButtons /> */}
         {children}
         <Footer />
         </main>

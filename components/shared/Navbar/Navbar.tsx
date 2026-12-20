@@ -179,7 +179,7 @@ export function Navbar() {
             {/* ============ Brand lockup ============ */}
             <div className="flex shrink-0 items-center">
               <Link href="/" aria-label={SiteConfig.brandName} className="block">
-                <div className="mt-1 h-auto w-44 sm:w-52 lg:mt-0 lg:w-56">
+                <div className="mt-1 h-auto w-38 lg:mt-0 lg:w-44">
                   <Logo />
                 </div>
               </Link>

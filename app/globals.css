@@ -4,6 +4,36 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* battery carousel component css start */
+/* ============================================
+   MARQUEE — right → left (both rows)
+   ============================================ */
+@keyframes marquee-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 40s linear infinite;
+}
+
+/* Faster on mobile — shorter travel distance */
+@media (max-width: 640px) {
+  .animate-marquee-left {
+    animation-duration: 25s;
+  }
+}
+
+/* Accessibility: pause when user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left {
+    animation: none;
+  }
+}
+
+/* battery carousel component css end */
+
+
 @theme inline {
     --font-heading: var(--font-serif);
     --font-serif: var(--font-serif);

@@ -6,12 +6,12 @@ export const SiteConfig = {
     url: "https://www.mekfastcarrepair.ae",
     email: "mekfastcarrepair@gmail.com",
     description: "Mekfast Car Repair Auto Mechanic Servic delivers 24/7 doorstep car repair and maintenance service across Dubai. Certified mechanics, transparent pricing, and a 5 to 30 minutes response time wherever your car breaks down, we come to you.",
-    displayNumber: "+971 50 143 8597",
+    displayNumber: "++971 55 101 1096",
     ogImage:"/ogImage.png",
     foundedYear:"2020",
-    phoneNumber: "+971501438597", 
-    numberCallLink: "tel:+971501438597",
-    whatsappCallLink: "https://wa.me/971501438597",
+    phoneNumber: "+971551011096", 
+    numberCallLink: "tel:+971551011096",
+    whatsappCallLink: "https://wa.me/971551011096",
     location: "G17 Street, East Centre, Jumeirah Park, Al Thanyah Fifth",
     city: "Dubai",
     country: "UAE",
@@ -138,8 +138,8 @@ serviceAreas: [
 
     contactLinks: [
         { name: "Map", icon: RiMapPinLine, href: "" },
-        { name: "Phone", icon: RiPhoneLine, href: "tel:+971509411265" },
-        { name: "Email", icon: RiMailLine, href: "mailto:dubaicarrepair@gmail.com" }
+        { name: "Phone", icon: RiPhoneLine, href: "tel:+971551011096" },
+        { name: "Email", icon: RiMailLine, href: "mailto:mekfastcarrepair@gmail.com" }
     ]
 };
 
