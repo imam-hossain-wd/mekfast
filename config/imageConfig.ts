@@ -117,12 +117,15 @@ import toyota from '../assets/brand/Japanese/toyota-icon.jpg';
 
 import aboutUs from '../assets/banners/about-us.png';
 import hero from "../assets/banners/hero.png";
+import onsite from "../assets/banners/onsite.png";
 
 
 export const banners = {
   aboutUs,
   hero,
+  onsite
 }
+
 
 export const brandsImages = {
     americanbrands: {

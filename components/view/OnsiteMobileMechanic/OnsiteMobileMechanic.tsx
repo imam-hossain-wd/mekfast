@@ -18,7 +18,7 @@ import {
   RiRadarFill,
 } from "@remixicon/react";
 
-import { heroBanner } from "@/config/imageConfig";
+import { banners, heroBanner } from "@/config/imageConfig";
 import { SiteConfig } from "@/config/siteConfig";
 
 /* ----------------------------------------------------------------
@@ -72,7 +72,7 @@ export function OnsiteMobileMechanic() {
   return (
     <section
       aria-labelledby="onsite-title"
-      className="relative isolate overflow-hidden bg-background py-14 sm:py-16 lg:py-20"
+      className="relative isolate overflow-hidden bg-background py-10"
     >
       {/* ==============================================================
           BACKGROUND — blueprint grid + warm glow (signature system)
@@ -208,24 +208,6 @@ export function OnsiteMobileMechanic() {
                 );
               })}
             </ul>
-
-            {/* Actions */}
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Link
-                href="/services"
-                className="group inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-primary px-6 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:shadow-xl hover:shadow-primary/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-              >
-                Explore onsite services
-                <RiArrowRightLine className="size-4 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-              <Link
-                href="/contact"
-                className="group inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-border bg-card/60 px-6 text-sm font-semibold text-foreground backdrop-blur transition-colors hover:border-primary/40 hover:bg-primary/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-              >
-                Book a mechanic
-                <RiArrowRightLine className="size-4 text-primary transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-              </Link>
-            </div>
           </div>
 
           {/* ---------------------------------------------------------
@@ -239,26 +221,26 @@ export function OnsiteMobileMechanic() {
               {/* Passport card */}
               <div className="relative overflow-hidden rounded-[26px] border border-border bg-muted shadow-2xl shadow-foreground/[0.08]">
                 {/* Media */}
-                <div className="relative aspect-[4/5] w-full">
+                <div className="relative aspect-[8/7] w-full">
                   <Image
-                    src={heroBanner?.hero}
+                    src={banners?.onsite}
                     alt={`Certified mobile car mechanic providing onsite repair in ${city}`}
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
-                    className="object-cover"
+                    // className="object-cover"
                   />
 
                   {/* Gradient wash */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
+                  {/* <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" /> */}
 
                   {/* Corner crop marks */}
-                  <div className="pointer-events-none absolute left-4 top-4 size-8">
+                  {/* <div className="pointer-events-none absolute left-4 top-4 size-8">
                     <span className="absolute left-0 top-0 h-px w-6 bg-primary/80" />
                     <span className="absolute left-0 top-0 h-6 w-px bg-primary/80" />
-                  </div>
+                  </div> */}
 
                   {/* Top-right live chip */}
-                  <div className="absolute right-4 top-4 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/40 px-2.5 py-1 backdrop-blur-md">
+                  {/* <div className="absolute right-4 top-4 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/40 px-2.5 py-1 backdrop-blur-md">
                     <span className="relative flex size-1.5">
                       <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-400/70" />
                       <span className="relative inline-flex size-1.5 rounded-full bg-emerald-400" />
@@ -266,17 +248,17 @@ export function OnsiteMobileMechanic() {
                     <span className="text-[9.5px] font-bold uppercase tracking-[0.16em] text-white">
                       Onsite now
                     </span>
-                  </div>
+                  </div> */}
 
                   {/* Bottom caption */}
-                  <div className="absolute inset-x-0 bottom-0 p-5">
+                  {/* <div className="absolute inset-x-0 bottom-0 p-5">
                     <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-primary">
                       Certified doorstep service
                     </p>
                     <p className="mt-1.5 text-sm font-semibold text-white/95">
                       Battery · Diagnostics · Repairs
                     </p>
-                  </div>
+                  </div> */}
                 </div>
 
                 {/* Punch-line divider */}
