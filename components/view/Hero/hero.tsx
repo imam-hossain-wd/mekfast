@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Image from "next/image";
 import {
   RiArrowRightLine,
@@ -14,7 +13,7 @@ import {
   RiRadarFill,
 } from "@remixicon/react";
 
-import { banners, heroBanner } from "@/config/imageConfig";
+import { banners } from "@/config/imageConfig";
 import { SiteConfig } from "@/config/siteConfig";
 
 /* ----------------------------------------------------------------
@@ -126,15 +125,16 @@ export function Hero() {
         </div>
 
         {/* ============================================================
-            MAIN — editorial 12-col grid
+            MAIN — mobile: column-reverse (image on top)
+                   desktop: row (text left, image right)
         ============================================================ */}
-        <div className="grid grid-cols-1 gap-12 py-8 lg:grid-cols-12 lg:gap-8 ">
+        <div className="flex flex-col-reverse gap-5 py-8 lg:flex-row lg:items-start lg:gap-8">
           {/* ---------------------------------------------------------
               LEFT — oversized typographic stack
           --------------------------------------------------------- */}
-          <div className="lg:col-span-7 lg:pr-6">
+          <div className="w-full lg:w-7/12 lg:pr-6">
             {/* Kicker */}
-            <div className="flex items-center gap-3">
+            <div className="hidden md:flex items-center gap-3">
               <span className="h-px w-8 bg-primary" />
               <span className="text-[11px] font-bold uppercase tracking-[0.28em] text-primary">
                 Mekfast Car Repair &amp; Auto Mechanic Dubai
@@ -143,7 +143,7 @@ export function Hero() {
 
             <h1
               id="hero-title"
-              className="mt-6 font-serif text-3xl md:text-4xl lg:text-5xl font-bold leading-[0.98] -tracking-[0.03em] text-foreground"
+              className="mt-6 font-serif text-3xl font-bold leading-[0.98] -tracking-[0.03em] text-foreground md:text-4xl lg:text-5xl"
             >
               Mobile Car Repair
               <br />
@@ -167,7 +167,9 @@ export function Hero() {
               </span>{" "}
               Onsite
               <br />
-              <span className="text-muted-foreground">Battery &amp; Mechanic</span>{" "}
+              <span className="text-muted-foreground">
+                Battery &amp; Mechanic
+              </span>{" "}
               <span className="text-primary">at Your Door.</span>
             </h1>
 
@@ -239,9 +241,19 @@ export function Hero() {
           </div>
 
           {/* ---------------------------------------------------------
-              RIGHT — "ticket" media card + overlapping dispatch chip
+              RIGHT — "ticket" media card + offset frame
           --------------------------------------------------------- */}
-          <div className="relative lg:col-span-5">
+          <div className="relative w-full lg:w-5/12">
+
+                   <div className="flex lg:hidden items-center gap-3 mb-6 -mt-4">
+              <span className="h-px w-8 bg-primary" />
+              <span className="text-[11px] font-bold uppercase tracking-[0.28em] text-primary">
+                Mekfast Car Repair &amp; Auto Mechanic Dubai
+              </span>
+            </div>
+
+
+
             <div className="relative mx-auto max-w-md lg:max-w-none">
               {/* Offset accent frame */}
               <div className="absolute -right-3 -top-3 h-full w-full rounded-[26px] border border-primary/30" />
@@ -255,21 +267,19 @@ export function Hero() {
                     fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 40vw"
-                    // className="object-cover"
                   />
-
-                  {/* Gradient wash */}
-                 
                 </div>
 
                 {/* Punch-line divider (ticket motif) */}
                 <div className="relative h-px bg-border">
                   <span className="absolute -left-3 top-1/2 size-5 -translate-y-1/2 rounded-full bg-background" />
                   <span className="absolute -right-3 top-1/2 size-5 -translate-y-1/2 rounded-full bg-background" />
-                </div> 
+                </div>
               </div>
             </div>
           </div>
+
+
         </div>
       </div>
     </section>

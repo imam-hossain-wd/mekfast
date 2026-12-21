@@ -18,7 +18,7 @@ import {
   RiRadarFill,
 } from "@remixicon/react";
 
-import { banners, heroBanner } from "@/config/imageConfig";
+import { banners } from "@/config/imageConfig";
 import { SiteConfig } from "@/config/siteConfig";
 
 /* ----------------------------------------------------------------

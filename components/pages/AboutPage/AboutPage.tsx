@@ -30,7 +30,7 @@ import {
 
 import { SiteConfig } from "@/config/siteConfig";
 import { aboutUs } from "@/data/businessInfo";
-import { heroBanner } from "@/config/imageConfig";
+import { banners } from "@/config/imageConfig";
 
 /* ------------------------------------------------------------------ */
 /*  Page metadata                                                     */
@@ -346,7 +346,7 @@ export default function AboutPage() {
                 <figure className="relative overflow-hidden rounded-[26px] border border-border bg-muted shadow-2xl shadow-foreground/[0.08]">
                   <div className="relative aspect-[4/5] w-full">
                     <Image
-                      src={heroBanner?.hero}
+                      src={banners?.hero}
                       alt={`Certified mobile car mechanic team in ${city}`}
                       fill
                       sizes="(max-width: 1024px) 100vw, 40vw"

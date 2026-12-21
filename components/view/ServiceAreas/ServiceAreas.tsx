@@ -1,12 +1,7 @@
-// components/sections/ServiceAreas.tsx
-
 import Link from "next/link";
 import {
   RiMapPinFill,
-  RiArrowRightLine,
   RiArrowRightUpLine,
-  RiTimeFill,
-  RiShieldCheckFill,
 } from "@remixicon/react";
 
 import { SiteConfig } from "@/config/siteConfig";
@@ -35,8 +30,8 @@ export function ServiceAreas() {
               "radial-gradient(ellipse 100% 80% at 50% 0%, black 20%, transparent 80%)",
           }}
         />
-        <div className="absolute -top-24 right-0 h-[460px] w-[460px] rounded-full bg-primary/[0.10] blur-[130px]" />
-        <div className="absolute bottom-0 left-1/4 h-[320px] w-[320px] rounded-full bg-primary/[0.06] blur-[110px]" />
+        <div className="absolute -top-24 right-0 h-[420px] w-[420px] rounded-full bg-primary/[0.08] blur-[120px]" />
+        <div className="absolute bottom-0 left-1/4 h-[300px] w-[300px] rounded-full bg-primary/[0.05] blur-[100px]" />
       </div>
 
       <div className="relative mx-auto w-full max-w-[1400px] px-5 sm:px-8 lg:px-12">
@@ -56,7 +51,7 @@ export function ServiceAreas() {
 
           <h2
             id="areas-title"
-            className="mt-5 font-serif text-[clamp(2rem,4.6vw,3.4rem)] font-bold leading-[1.02] -tracking-[0.03em] text-foreground"
+            className="mt-5 font-serif text-[clamp(1.9rem,4.2vw,3.1rem)] font-bold leading-[1.05] -tracking-[0.03em] text-foreground"
           >
             We&apos;re already{" "}
             <span className="relative inline-block">
@@ -81,7 +76,7 @@ export function ServiceAreas() {
             .
           </h2>
 
-          <p className="mx-auto mt-4 max-w-lg text-[15px] leading-relaxed text-muted-foreground md:text-base">
+          <p className="mx-auto mt-4 max-w-lg text-[14.5px] leading-relaxed text-muted-foreground sm:text-[15px]">
             {serviceAreas.length} service areas across {city} — dispatched
             citywide with a{" "}
             <span className="font-semibold text-foreground">
@@ -94,21 +89,21 @@ export function ServiceAreas() {
         {/* ============================================================
             AREA GRID — every service area, one clean grid
         ============================================================ */}
-        <ul className="mt-12 grid grid-cols-2 gap-3 sm:mt-14 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+        <ul className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
           {serviceAreas.map((area) => (
             <li key={area.slug}>
               <Link
                 href={`/area-we-serve/${area.slug}`}
-                className="group relative flex items-center justify-between gap-2 overflow-hidden rounded-2xl border border-border bg-card p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/[0.08]"
+                className="group relative flex items-center justify-between gap-2 overflow-hidden rounded-xl border border-border bg-card px-3.5 py-3 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/[0.08] sm:px-4 sm:py-3.5"
               >
-                {/* Top accent wipe-in */}
-                <span className="absolute inset-x-0 top-0 h-[2px] origin-left bg-primary transition-transform duration-500" />
+                {/* Top accent — wipes in on hover */}
+                <span className="absolute inset-x-0 top-0 h-[2px] origin-left scale-x-0 bg-primary transition-transform duration-500 group-hover:scale-x-100" />
 
                 <div className="flex min-w-0 items-center gap-2.5">
-                  <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 transition-transform duration-300 scale-105">
+                  <span className="flex size-7 shrink-0 items-center justify-center rounded-lg bg-primary/10 transition-transform duration-300 group-hover:scale-105 sm:size-8">
                     <RiMapPinFill className="size-3.5 text-primary" />
                   </span>
-                  <span className="truncate text-[13px] font-semibold text-foreground">
+                  <span className="truncate text-[12.5px] font-semibold text-foreground sm:text-[13px]">
                     {area.name}
                   </span>
                 </div>

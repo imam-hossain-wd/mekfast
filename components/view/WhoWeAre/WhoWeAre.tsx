@@ -20,7 +20,7 @@ import {
 } from "@remixicon/react";
 
 import { SiteConfig } from "@/config/siteConfig";
-import { banners, heroBanner } from "@/config/imageConfig";
+import { banners} from "@/config/imageConfig";
 import { aboutUs } from "@/data/businessInfo";
 
 /* ------------------------------------------------------------------ */

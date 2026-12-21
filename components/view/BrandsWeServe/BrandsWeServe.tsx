@@ -110,7 +110,7 @@
 
 
 "use client";
-
+import type { StaticImageData } from "next/image";
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import {
@@ -349,10 +349,12 @@ export default function BrandsWeService() {
 /* ============================================================
    BRAND TILE — premium hover + name reveal
 ============================================================ */
+
+
 function BrandTile({
   brand,
 }: {
-  brand: { name: string; logo: string };
+  brand: { name: string; logo: string | StaticImageData };
 }) {
   return (
     <div className="group/tile relative flex aspect-square flex-col items-center justify-center overflow-hidden rounded-2xl border border-border bg-card p-3 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/[0.08]">
